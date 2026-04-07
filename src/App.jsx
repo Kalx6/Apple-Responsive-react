@@ -2,15 +2,15 @@ import "./App.css";
 import "./assets/css/styles.css";
 import "./assets/css/bootstrap.css";
 import Header from "./Components/Header";
-import Alert from "./Components/Alert";
-import FirstSection from "./Components/FirstSection";
+import Main from "./Components/Main";
+import Footer from './Components/Footer';
 
 function App() {
   return (
     <>
       <Header />;
-      <Alert />;
-      <FirstSection />;
+      <Main />;
+      <Footer/>
     </>
   );
 }
