@@ -1,16 +1,52 @@
-# React + Vite
+# Apple Homepage UI Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a responsive clone of the Apple homepage built using React (Vite) and Bootstrap for layout and responsiveness. The application is structured using React functional components, organized into nine reusable components to maintain clean architecture and scalability.
 
-Currently, two official plugins are available:
+Styling is implemented using a combination of Bootstrap and custom CSS for precise UI control and layout refinement. The design closely replicates Apple’s modern interface style, including typography powered by the Montserrat Google Font and icons integrated using Font Awesome.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project demonstrates component-based architecture, responsive design principles, and structured frontend development practices using modern React tooling.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ⚛️ React (JavaScript)
+- ⚡ Vite
+- 🎨 Bootstrap
+- 🌐 HTML5
+- 🎯 CSS3
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ Built with React (Vite) for fast development and optimized performance
+- 🧩 Component-Based Architecture using 9 reusable functional components
+- 📱 Fully Responsive Design powered by Bootstrap
+- 🎨 Custom Styling with CSS for detailed UI control
+- 🔤 Google Font Integration (Montserrat) for modern typography
+- ⭐ Font Awesome Icons for scalable and clean icon usage
+- 🏗️ Structured Project Organization for maintainability and scalability
+
+## Screenshots
+
+### Desktop
+
+![App Screenshot](./src/assets/images/home/apple-react-desktop-screenshot.png)
+
+### Small Screen
+
+![App Screenshot](./src/assets/images/home/apple-react-small-screen-sceenshoot.png)
+
+## Installation
+
+#### Install my-project with npm
+
+```bash
+ git clone https://github.com/Kalx6/Apple-Responsive-react.git
+ cd Apple-Responsive-react
+ npm install
+ npm run dev
+```
+
+#### Then open:
+
+```
+http://localhost:3000
+```
