@@ -1,16 +1,27 @@
 import "./App.css";
-import "./assets/css/styles.css";
 import "./assets/css/bootstrap.css";
-import Header from "./Components/Header";
-import Main from "./Components/Main";
-import Footer from './Components/Footer';
+import Footer from "./components/Footer/Footer";
+import Header from "./components/Header/Header";
+import Alert from "./components/Alert/Alert";
+import FirstSection from "./components/FirstSection/FirstSection";
+import SecondSection from "./components/SecondSection/SecondSection";
+import ThirdSection from "./components/ThirdSection/ThirdSection";
+import FourthSection from "./components/FourthSection/FourthSection";
+import FifthSection from "./components/FifthSection/FifthSection";
+import SixthSection from "./components/SixthSection/SixthSection";
 
 function App() {
   return (
     <>
       <Header />;
-      <Main />;
-      <Footer/>
+      <Alert />;
+      <FirstSection />;
+      <SecondSection />;
+      <ThirdSection />;
+      <FourthSection />;
+      <FifthSection />;
+      <SixthSection />;
+      <Footer />;
     </>
   );
 }
