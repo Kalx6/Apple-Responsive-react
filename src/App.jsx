@@ -1,5 +1,5 @@
 import "./App.css";
-import "./assets/css/bootstrap.css";
+import "bootstrap/dist/css/bootstrap.min.css";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
 import Alert from "./components/Alert/Alert";
